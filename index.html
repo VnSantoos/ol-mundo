@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Linguagens de Programação</title>
+<style>
+  :root {
+    --bg-color: #f9f9f9;
+    --text-color: #222;
+    --card-bg: #fff;
+    --accent: #0078ff;
+  }
+
+  body.dark {
+    --bg-color: #121212;
+    --text-color: #f1f1f1;
+    --card-bg: #1e1e1e;
+    --accent: #ffa500;
+  }
+
+  body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    margin: 0;
+    padding: 0;
+    transition: all 0.3s;
+  }
+
+  header {
+    text-align: center;
+    padding: 1.5em;
+    background: linear-gradient(90deg, var(--accent), #00b4ff);
+    color: white;
+  }
+
+  .toggle-theme {
+    margin-top: 10px;
+    padding: 8px 14px;
+    border: none;
+    border-radius: 8px;
+    background: white;
+    color: var(--accent);
+    cursor: pointer;
+    font-weight: bold;
+  }
+
+  .container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    gap: 20px;
+    padding: 30px;
+    max-width: 1200px;
+    margin: auto;
+  }
+
+  .card {
+    background-color: var(--card-bg);
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+  }
+
+  .card:hover {
+    transform: scale(1.03);
+  }
+
+  .card img {
+    width: 60px;
+    height: 60px;
+  }
+
+  .card h3 {
+    margin: 10px 0;
+    color: var(--accent);
+  }
+
+  pre {
+    background: #222;
+    color: #00ff9d;
+    padding: 10px;
+    border-radius: 8px;
+    overflow-x: auto;
+  }
+
+  footer {
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+    background: var(--card-bg);
+    margin-top: 20px;
+  }
+</style>
+</head>
+
+<body>
+<header>
+  <h1>Linguagens de Programação</h1>
+  <p>Conheça algumas das principais linguagens e veja exemplos de código “Olá Mundo”.</p>
+  <button class="toggle-theme" onclick="toggleTheme()">🌙 Mudar Tema</button>
+</header>
+
+<section class="container">
+
+  <div class="card">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript">
+    <h3>JavaScript</h3>
+    <p><strong>Origem:</strong> Criada em 1995 por Brendan Eich.</p>
+    <p><strong>Características:</strong> Linguagem dinâmica usada principalmente no desenvolvimento web.</p>
+    <p><strong>Usos:</strong> Desenvolvimento de sites, aplicações web e interações dinâmicas.</p>
+    <pre>console.log("Olá Mundo");</pre>
+  </div>
+
+  <div class="card">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python">
+    <h3>Python</h3>
+    <p><strong>Origem:</strong> Criada em 1991 por Guido van Rossum.</p>
+    <p><strong>Características:</strong> Foco em legibilidade e simplicidade.</p>
+    <p><strong>Usos:</strong> IA, ciência de dados, web e automação.</p>
+    <pre>print("Olá Mundo")</pre>
+  </div>
+
+  <div class="card">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" alt="C#">
+    <h3>C#</h3>
+    <p><strong>Origem:</strong> Desenvolvida pela Microsoft em 2000.</p>
+    <p><strong>Características:</strong> Fortemente tipada, orientada a objetos e integrada ao .NET.</p>
+    <p><strong>Usos:</strong> Desenvolvimento de jogos (Unity), sistemas desktop e web.</p>
+    <pre>Console.WriteLine("Olá Mundo");</pre>
+  </div>
+
+  <div class="card">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java">
+    <h3>Java</h3>
+    <p><strong>Origem:</strong> Criada em 1995 pela Sun Microsystems.</p>
+    <p><strong>Características:</strong> Portável, segura e orientada a objetos.</p>
+    <p><strong>Usos:</strong> Aplicações corporativas, Android e servidores.</p>
+    <pre>System.out.println("Olá Mundo");</pre>
+  </div>
+
+  <div class="card">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++">
+    <h3>C++</h3>
+    <p><strong>Origem:</strong> Criada em 1983 por Bjarne Stroustrup.</p>
+    <p><strong>Características:</strong> Linguagem poderosa e de alto desempenho.</p>
+    <p><strong>Usos:</strong> Jogos, sistemas embarcados e softwares de engenharia.</p>
+    <pre>#include &lt;iostream&gt;
+using namespace std;
+int main() {
+  cout &lt;&lt; "Olá Mundo";
+  return 0;
+}</pre>
+  </div>
+
+  <div class="card">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/assembly/assembly-original.svg" alt="Assembly">
+    <h3>Assembly</h3>
+    <p><strong>Origem:</strong> Década de 1940, próxima ao código de máquina.</p>
+    <p><strong>Características:</strong> Linguagem de baixo nível e específica por processador.</p>
+    <p><strong>Usos:</strong> Sistemas embarcados, controladores e firmware.</p>
+    <pre>section .data
+msg db "Olá Mundo",0Ah
+section .text
+global _start
+_start:
+  mov eax, 4
+  mov ebx, 1
+  mov ecx, msg
+  mov edx, 10
+  int 0x80</pre>
+  </div>
+
+</section>
+
+<footer>
+  <p>Desenvolvido por [Seu Nome] — 2025</p>
+</footer>
+
+<script>
+  function toggleTheme() {
+    document.body.classList.toggle("dark");
+  }
+</script>
+</body>
+</html>
